@@ -163,6 +163,10 @@
               {% endif %}
             {% endif %}
           {% endfor %}
+          <!-- CV: links straight to the PDF rather than to a page -->
+          <li class="nav-item">
+            <a class="nav-link" href="{{ site.data.contact.cv_pdf | relative_url }}">cv</a>
+          </li>
           {% if site.search_enabled %}
             <!-- Search -->
             <li class="nav-item">
