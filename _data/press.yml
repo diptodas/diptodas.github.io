@@ -1,4 +1,4 @@
-# Press and media coverage, shown on the /media/ page. The page sorts entries by date.
+# Press and media coverage, shown on the /press/ page. The page sorts entries by date.
 # Fields: date (YYYY-MM-DD), outlet, title, url,
 #   when (optional: shown instead of the month and year, e.g. "Summer 2022"),
 #   translation (optional: English title, shown after a non-English title),

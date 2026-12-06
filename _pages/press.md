@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /media/
-title: media
+permalink: /press/
+title: press
 description: Media coverage of my research and interviews.
 nav: true
 nav_order: 4
