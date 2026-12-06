@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper on [how YouTubers negotiate audience tensions, platform governance, and state influence](/assets/pdf/GROUP27_decolonial.pdf) got accepted at GROUP 2027!
+Our paper on [a global comparative study of AI registers](/assets/pdf/DxConf26_global.pdf) got accepted at DxConf 2026!
