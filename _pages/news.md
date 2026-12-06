@@ -1,7 +1,7 @@
 ---
 layout: page
-title: news
-permalink: /news/
+title: updates
+permalink: /updates/
 description: Recent papers, awards, media coverage, and other updates.
 nav: true
 nav_order: 5

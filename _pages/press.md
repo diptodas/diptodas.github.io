@@ -30,7 +30,8 @@ _styles: |
     font-size: 0.95rem;
   }
 ---
-{% assign press_items = site.data.media | sort: "date" | reverse %}
+
+{% assign press_items = site.data.press | sort: "date" | reverse %}
 {% assign press_years = press_items | group_by_exp: "item", "item.date | date: '%Y'" %}
 
 {% for year in press_years %}
