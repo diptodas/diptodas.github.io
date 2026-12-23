@@ -82,7 +82,7 @@
   {% assign sameaslinks = '' | split: ',' %}
   {% for social in site.data.contact %}
     {% case social[0] %}
-      {% when 'address' or 'cv_pdf' or 'resume_pdf' %}
+      {% when 'address' or 'cv_pdf' or 'resume_pdf' or 'resume_docx' %}
         {% comment %}These contact details are not public profile URLs.{% endcomment %}
       {% when 'calendar_url' %}
         {% capture link %}{{ social[1] }}{% endcapture %}
